@@ -1,6 +1,7 @@
 ﻿using BlogWeb.Data;
 using BlogWeb.DI.Interfaces;
 using BlogWeb.Models;
+using Microsoft.EntityFrameworkCore;
 using System;
 
 namespace BlogWeb.DI.Repositories
@@ -13,35 +14,39 @@ namespace BlogWeb.DI.Repositories
             _context = context;
         }
 
-        public IEnumerable<Product> GetAll()
+        public async Task<IEnumerable<Product>> GetAllAsync()
         {
-            var products = _context.Products.ToList();
-            return products;
+            var products = await _context.Products.ToListAsync();
+            return products;            
         }
 
-        public Product? GetById(int id)
+        public async Task<Product> GetByIdAsync(int id)
         {
-            var product = _context.Products.Find(id);
+            var product = await _context.Products.FindAsync(id);
             return product;
         }
-        public void Add(Product product)
+        public async Task<Product> AddAsync(Product product)
         {
-            _context.Products.Add(product);
-            _context.SaveChanges();
+            await _context.Products.AddAsync(product);   
+            await _context.SaveChangesAsync();          
+            return product;                               
         }
-        public void Update(Product product) 
+
+        public async Task<Product> UpdateAsync(Product product) 
         {
             _context.Products.Update(product);
-            _context.SaveChanges();
+            await _context.SaveChangesAsync();
+            return product;
         }
-        public void Delete(int id)
+        public async Task<int> DeleteAsync(int id)
         {
-            var product = GetById(id);
-            if (product != null) 
-            {
+            var product = await _context.Products.FindAsync(id);
+            if (product != null)
+            {   
                 _context.Products.Remove(product);
-                _context.SaveChanges();
+                return await _context.SaveChangesAsync();
             }
+            return 0;
         }       
     }
 }

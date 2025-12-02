@@ -1,25 +1,42 @@
-﻿//// wwwroot/js/products.js  ← Copy-paste this exact code
-//document.addEventListener('click', e => {
-//    const btn = e.target.closest('.delete-btn');
-//    if (!btn) return;
-//    if (!confirm('Delete this product?')) return;
+﻿document.addEventListener("DOMContentLoaded", loadProducts);
 
-//    const form = new FormData();
-//    form.append('id', btn.dataset.id);
+function loadProducts() {
+    fetch("/Products/GetAll")
+        .then(r => r.json())
+        .then(x => {
+            let html = '';
+            if (x.success && x.data.length > 0) {
+                for (let p of x.data) {
+                    html += `<tr>
+                        <td>${p.productId}</td>
+                        <td>${p.productName}</td>
+                        <td>${p.productWeight}</td>
+                        <td>${p.productLength}</td>
+                        <td>${p.productWidth}</td>
+                        <td>
+                          <a href="/Products/Edit?id=${p.productId}" 
+                                class="btn btn-success btn-sm">Edit</a>
+                          <button onclick="deleteProduct(${p.productId})"
+                                class="btn btn-danger btn-sm">Delete</button>
+                        </td>
+                    </tr>`;
+                }
+            } 
+            document.getElementById("list-products").innerHTML = html;
+        })
+}
 
-//    fetch('/Products/Delete', {
-//        method: 'POST',
-//        body: form,
-//        headers: {
-//            'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value
-//        }
-//    })
-//        .then(r => r.json())
-//        .then(res => {
-//            if (res.success) {
-//                btn.closest('tr').remove();
-//            } else {
-//                alert('Failed');
-//            }
-//        });
-//});
+
+function deleteProduct(id) {
+    if (!confirm('Are you sure to delete?')) return;
+    fetch(`/Products/Delete/${id}`, {
+        method: 'POST',
+    })
+        .then(r => r.json())
+        .then(result => {
+            if (result.success) {
+                loadProducts();
+            }
+        });
+}
+

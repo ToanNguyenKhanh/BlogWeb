@@ -13,6 +13,14 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\createProduct.js",
+      "PackagePath": "staticwebassets\\js\\createProduct.js"
+    },
+    {
+      "Id": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\editProduct.js",
+      "PackagePath": "staticwebassets\\js\\editProduct.js"
+    },
+    {
       "Id": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\products.js",
       "PackagePath": "staticwebassets\\js\\products.js"
     },

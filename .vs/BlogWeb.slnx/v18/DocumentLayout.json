@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\wwwroot\\js\\editproduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\wwwroot\\js\\editproduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\wwwroot\\js\\createproduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\wwwroot\\js\\createproduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\di\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\di\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\di\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\di\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\di\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\di\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\di\\repositories\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\di\\repositories\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\di\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\di\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\views\\shared\\_login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\views\\shared\\_login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|c:\\users\\itintern\\source\\repos\\blogweb\\blogweb\\views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{930271EC-2F4A-4707-8AEB-A1C8DF27CBBF}|BlogWeb\\BlogWeb.csproj|solutionrelative:blogweb\\views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "BlogWeb\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA4wDkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:51:54.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BlogWeb\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "BlogWeb\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T07:23:04.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "BlogWeb\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "BlogWeb\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T06:16:52.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\DI\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "BlogWeb\\DI\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:51:50.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "BlogWeb\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "BlogWeb\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:04:20.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "BlogWeb\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "BlogWeb\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T08:17:40.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\DI\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "BlogWeb\\DI\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:50:02.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "BlogWeb\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:50:25.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Models\\Customer.cs",
+              "RelativeToolTip": "BlogWeb\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:50:19.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_AccountLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeDocumentMoniker": "BlogWeb\\Views\\Shared\\_AccountLayout.cshtml",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeToolTip": "BlogWeb\\Views\\Shared\\_AccountLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T09:48:53.417Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "editProduct.js",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\editProduct.js",
+              "RelativeDocumentMoniker": "BlogWeb\\wwwroot\\js\\editProduct.js",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\editProduct.js",
+              "RelativeToolTip": "BlogWeb\\wwwroot\\js\\editProduct.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T07:22:21.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "createProduct.js",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\createProduct.js",
+              "RelativeDocumentMoniker": "BlogWeb\\wwwroot\\js\\createProduct.js",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\createProduct.js",
+              "RelativeToolTip": "BlogWeb\\wwwroot\\js\\createProduct.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T06:22:20Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "products.js",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\products.js",
+              "RelativeDocumentMoniker": "BlogWeb\\wwwroot\\js\\products.js",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\wwwroot\\js\\products.js",
+              "RelativeToolTip": "BlogWeb\\wwwroot\\js\\products.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-02T01:37:48.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\DI\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "BlogWeb\\DI\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:56:29.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\DI\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "BlogWeb\\DI\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:50:36.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SeedService.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Repositories\\SeedService.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\DI\\Repositories\\SeedService.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\DI\\Repositories\\SeedService.cs",
+              "RelativeToolTip": "BlogWeb\\DI\\Repositories\\SeedService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:28:14.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "BlogWeb\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "BlogWeb\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:29:00.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Shared\\_Login.cshtml",
+              "RelativeDocumentMoniker": "BlogWeb\\Views\\Shared\\_Login.cshtml",
+              "ToolTip": "C:\\Users\\itintern\\source\\repos\\BlogWeb\\BlogWeb\\Views\\Shared\\_Login.cshtml",
+              "RelativeToolTip": "BlogWeb\\Views\\Shared\\_Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:14:58.78Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

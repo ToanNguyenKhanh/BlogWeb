@@ -13,28 +13,39 @@ namespace BlogWeb.DI.Repositories
             _context = context;
         }
 
-        public IEnumerable<Customer> GetAll()
+        public async Task<IEnumerable<Customer>> GetAllAsync()
         {
-            var customer = _context.Customers.ToList();
+            var customers = await _context.Customers.ToListAsync();
+            return customers;
+        }
+        public async Task<Customer> GetByIdAsync(int id)
+        {
+            var customer = await _context.Customers.FindAsync(id);
             return customer;
         }
-        public Customer GetById(int id)
+        public async Task<Customer> AddAsync(Customer customer)
         {
-            var customer = _context.Customers.Find(id);
-            return customer;
+            await _context.Customers.AddAsync(customer);   
+            await _context.SaveChangesAsync();           
+            return customer;                               
         }
-        public void Add (Customer customer)
-        {
-            _context.Customers.Add(customer);
-        }
-        public void Update (Customer customer)
+
+        public async Task<Customer> UpdateAsync (Customer customer)
         {
             _context.Customers.Update(customer);
+            await _context.SaveChangesAsync();
+            return customer;
         }
-        public void Delete (int id)
+        public async Task<int> DeleteAsync(int id)
         {
-            _context.Customers.ExecuteDelete();
-            _context.SaveChanges();
+            var customer = await _context.Products.FindAsync(id);
+            if (customer != null)
+            {
+                _context.Products.Remove(customer);
+                await _context.SaveChangesAsync();
+            }
+            return 0;
         }
+
     }
 }

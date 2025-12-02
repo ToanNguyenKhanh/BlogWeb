@@ -5,10 +5,10 @@ namespace BlogWeb.DI.Interfaces
 {
     public interface ICustomerRepository
     {
-        IEnumerable<Customer> GetAll();
-        Customer GetById(int id);
-        void Add (Customer customer);
-        void Update (Customer customer);
-        void Delete (int id);
+        Task<IEnumerable<Customer>> GetAllAsync();    
+        Task<Customer> GetByIdAsync(int id);
+        Task<Customer> AddAsync(Customer customer);
+        Task<Customer> UpdateAsync(Customer customer);
+        Task<int> DeleteAsync(int id);
     }
 }

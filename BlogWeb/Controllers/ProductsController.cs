@@ -1,7 +1,7 @@
-﻿
-using BlogWeb.DI.Interfaces;
+﻿using BlogWeb.DI.Interfaces;
 using BlogWeb.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.CodeAnalysis;
 
 namespace BlogWeb.Controllers
 {
@@ -13,82 +13,73 @@ namespace BlogWeb.Controllers
         {
             _repo = repo;
         }
-        [Route("")]          
-        [Route("index")]
+
         public IActionResult Index()
         {
-            return View(); 
+            return View();
         }
 
-        //[HttpGet]
-        //public IActionResult GetAll()
-        //{
-        //    var products = _repo.GetAll();
-        //    return Json(new { success = true, data = products });
-        //}
         [HttpGet]
-        public IActionResult GetAll()
+        public async Task<IActionResult> GetAll()
         {
-            var products = _repo.GetAll().Select(p => new
-            {
-                productId = p.ProductId,
-                productName = p.ProductName,
-                productWeight = p.ProductWeight,
-                productLength = p.ProductLength,
-                productWidth = p.ProductWidth
-            });
-
+            var products = await _repo.GetAllAsync();
             return Json(new { success = true, data = products });
         }
 
-
         [HttpGet]
-        public IActionResult GetById(int id)
+        public async Task<IActionResult> GetById(int id)
         {
-            var product = _repo.GetById(id);
+            var product = await _repo.GetByIdAsync(id);
             if (product == null)
                 return Json(new { success = false, message = "Product not found" });
 
             return Json(new { success = true, data = product });
         }
-        
+
+        [HttpGet]
+        public IActionResult Create()
+        {
+            return View();
+        }
+
         [HttpPost]
-        public IActionResult Create([FromBody] Product product)
+        public async Task<IActionResult> Create(Product product)
         {
             if (!ModelState.IsValid)
                 return Json(new { success = false, message = "Invalid data" });
 
-            _repo.Add(product);
+            await _repo.AddAsync(product);
             return Json(new { success = true, message = "Product created" });
         }
 
-        
-        [HttpPost]
-        public IActionResult Edit([FromBody] Product product)
+        [HttpGet]
+        public async Task<IActionResult> Edit(int id)
         {
-            if (!ModelState.IsValid)
-                return Json(new { success = false, message = "Invalid data" });
-
-            _repo.Update(product);
-            return Json(new { success = true, message = "Product updated" });
+            var product = await _repo.GetByIdAsync(id);
+            if (product == null) return NotFound();
+            return View(product); // TRẢ VỀ TRANG HTML RIÊNG + DỮ LIỆU SẴN
         }
 
-        
         [HttpPost]
-        public IActionResult Delete(int id)
+        public async Task<IActionResult> Update([FromBody] Product product)
+        {
+            if (!ModelState.IsValid) return Json(new { success = false, message = "Dữ liệu lỗi!" });
+            await _repo.UpdateAsync(product);
+            return Json(new { success = true, message = "Cập nhật thành công!" });
+        }   
+
+        [HttpPost]
+        public async Task<IActionResult> Delete(int id)
         {
             if (id <= 0)
                 return Json(new { success = false, message = "Invalid ID" });
 
-            try
-            {
-                _repo.Delete(id);
-                return Json(new { success = true, message = "Product deleted" });
-            }
-            catch
-            {
-                return Json(new { success = false, message = "Delete failed" });
-            }
+            int deletedRows = await _repo.DeleteAsync(id);
+
+            if (deletedRows > 0)
+                return Json(new { success = true, message = "Deleted successfully" });
+
+            return Json(new { success = false, message = "Product not found" });
         }
     }
 }
